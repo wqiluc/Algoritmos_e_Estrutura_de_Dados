@@ -52,4 +52,4 @@
 // Por quê? Que mudança na função hash evitaria isso?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_hash/Questao_03_Hash_Strings_Encadeamento.cpp" -o "AV2/Buscas/exércicios_hash/q3.out" && "./AV2/Buscas/exércicios_hash/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/hash/Questao_03_Hash_Strings_Encadeamento.cpp" -o "final/exércicios/av2/buscas/hash/q3.out" && "./final/exércicios/av2/buscas/hash/q3.out"

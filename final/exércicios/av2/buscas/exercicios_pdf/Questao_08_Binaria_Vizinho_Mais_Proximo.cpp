@@ -25,4 +25,4 @@
 // valor 100 → não encontrado, mais próximo: 55   (depois do último)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_08_Binaria_Vizinho_Mais_Proximo.cpp" -o "AV2/exércicios pdf/q8.out" && "./AV2/exércicios pdf/q8.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_08_Binaria_Vizinho_Mais_Proximo.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q8.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q8.out"

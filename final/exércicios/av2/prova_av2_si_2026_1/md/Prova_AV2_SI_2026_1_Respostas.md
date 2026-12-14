@@ -3,9 +3,9 @@
 Resolução da prova da 2ª unidade do semestre passado. Resolva **no papel** antes de abrir as respostas: na prova o **processo** é avaliado, não só o vetor final.
 
 📄 Prova: [Prova AV2 SI 2026_1.pdf](<../pdf/Prova AV2 SI 2026_1.pdf>)
-📝 Enunciados: [revisaoAV2/c++/](../c++/) (Q03 a Q09 são só no papel, escrevendo o vetor; a Q10 tem código)
+📝 Enunciados: [c++/](../c++/) (Q03 a Q09 são só no papel, escrevendo o vetor; a Q10 tem código)
 
-Todos os algoritmos seguem **o código dos slides** (o mesmo das notas da [Aula 07](../../AV2/md/Aula07_Ordenacao_Simples.md) e da [Aula 08](../../AV2/md/Aula08_Ordenacao_Avancada.md)).
+Todos os algoritmos seguem **o código dos slides** (o mesmo das notas da [Aula 07](../../../../conteudoav2/1_sorts_simples/Aula07_Ordenacao_Simples.md) e da [Aula 08](../../../../conteudoav2/2_sorts_avancados/Aula08_Ordenacao_Avancada.md)).
 
 | Questão | Assunto                       | Pontos | Arquivo                                                                                       |
 |---------|-------------------------------|--------|-----------------------------------------------------------------------------------------------|

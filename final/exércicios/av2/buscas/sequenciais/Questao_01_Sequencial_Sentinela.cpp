@@ -32,7 +32,7 @@
 // Pergunta: por que a sentinela praticamente corta as comparações pela metade?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_sequenciais/Questao_01_Sequencial_Sentinela.cpp" -o "AV2/Buscas/exércicios_sequenciais/q1.out" && "./AV2/Buscas/exércicios_sequenciais/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sequenciais/Questao_01_Sequencial_Sentinela.cpp" -o "final/exércicios/av2/buscas/sequenciais/q1.out" && "./final/exércicios/av2/buscas/sequenciais/q1.out"
 
 #include <iostream>
 using namespace std;

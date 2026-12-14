@@ -20,7 +20,7 @@
 // Iteração 9 (sem troca)     → 1 6 12 15 25 33 42 60 75 90
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_27_Selection_Iteracoes.cpp" -o "AV2/lista 1 - 2ª unidade/q27.out" && "./AV2/lista 1 - 2ª unidade/q27.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_27_Selection_Iteracoes.cpp" -o "final/exércicios/av2/lista_1/q27.out" && "./final/exércicios/av2/lista_1/q27.out"
 
 #include <iostream>
 #include <utility>

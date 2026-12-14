@@ -51,4 +51,4 @@
 // Por que não dá para simplesmente copiar a tabela antiga para dentro da nova?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_hash/Questao_04_Hash_Fator_De_Carga_Rehash.cpp" -o "AV2/Buscas/exércicios_hash/q4.out" && "./AV2/Buscas/exércicios_hash/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/hash/Questao_04_Hash_Fator_De_Carga_Rehash.cpp" -o "final/exércicios/av2/buscas/hash/q4.out" && "./final/exércicios/av2/buscas/hash/q4.out"

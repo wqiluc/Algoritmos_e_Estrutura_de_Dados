@@ -20,7 +20,7 @@
 // Vetor depois de inserir → 5 10 15 20 25 27 30 35 40 45 50
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_06_Binaria_Posicao_Insercao.cpp" -o "AV2/lista 1 - 2ª unidade/q6.out" && "./AV2/lista 1 - 2ª unidade/q6.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_06_Binaria_Posicao_Insercao.cpp" -o "final/exércicios/av2/lista_1/q6.out" && "./final/exércicios/av2/lista_1/q6.out"
 
 #include <iostream>
 using namespace std;

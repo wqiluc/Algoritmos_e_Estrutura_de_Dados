@@ -175,9 +175,9 @@ Sem o ponteiro `atras`, enfileirar exigiria **percorrer toda a fila** a cada ins
 
 <h2 align="left" id="6-implementacao-completa">📄 6. Implementação completa</h2>
 
-**C** — [`c/Filas.c`](../c/Filas.c)
+**C** — [`Filas.c`](Filas.c)
 
-**C++** — [`c++/Filas.cc`](../c++/Filas.cc)
+**C++** — [`Filas.cc`](Filas.cc)
 
 | Aspecto | C | C++ |
 |---|---|---|

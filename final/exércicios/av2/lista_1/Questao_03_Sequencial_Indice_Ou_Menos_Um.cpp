@@ -11,7 +11,7 @@
 // valor 55 → -1 (percorreu os 10 elementos e não achou)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_03_Sequencial_Indice_Ou_Menos_Um.cpp" -o "AV2/lista 1 - 2ª unidade/q3.out" && "./AV2/lista 1 - 2ª unidade/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_03_Sequencial_Indice_Ou_Menos_Um.cpp" -o "final/exércicios/av2/lista_1/q3.out" && "./final/exércicios/av2/lista_1/q3.out"
 
 #include <iostream>
 using namespace std;

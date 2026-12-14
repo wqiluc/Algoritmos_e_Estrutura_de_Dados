@@ -19,7 +19,7 @@
 // (8 elementos → 7 passadas; o 1 repetido não é trocado com o outro 1)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_20_Bubble_Iteracoes.cpp" -o "AV2/lista 1 - 2ª unidade/q20.out" && "./AV2/lista 1 - 2ª unidade/q20.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_20_Bubble_Iteracoes.cpp" -o "final/exércicios/av2/lista_1/q20.out" && "./final/exércicios/av2/lista_1/q20.out"
 
 #include <iostream>
 #include <utility>

@@ -13,7 +13,7 @@
 // Vetor ordenado → 45 31 25 18 12 11 9 7 6 3
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_12_Bubble_Sort_Decrescente.cpp" -o "AV2/lista 1 - 2ª unidade/q12.out" && "./AV2/lista 1 - 2ª unidade/q12.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_12_Bubble_Sort_Decrescente.cpp" -o "final/exércicios/av2/lista_1/q12.out" && "./final/exércicios/av2/lista_1/q12.out"
 
 #include <iostream>
 #include <utility>

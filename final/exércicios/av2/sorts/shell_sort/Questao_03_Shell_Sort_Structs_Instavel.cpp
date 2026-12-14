@@ -33,4 +33,4 @@
 //    mesmos alunos e comparar.
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_shell_sort/Questao_03_Shell_Sort_Structs_Instavel.cpp" -o "AV2/Sorts/exércicios_shell_sort/q3.out" && "./AV2/Sorts/exércicios_shell_sort/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/shell_sort/Questao_03_Shell_Sort_Structs_Instavel.cpp" -o "final/exércicios/av2/sorts/shell_sort/q3.out" && "./final/exércicios/av2/sorts/shell_sort/q3.out"

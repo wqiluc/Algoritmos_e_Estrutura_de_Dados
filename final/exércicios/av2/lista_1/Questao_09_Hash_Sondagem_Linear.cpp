@@ -19,7 +19,7 @@
 // Buscar 37 → 7 (17) → 8 (27) → 9 (37) → achou na posição 9, 3 tentativas
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_09_Hash_Sondagem_Linear.cpp" -o "AV2/lista 1 - 2ª unidade/q9.out" && "./AV2/lista 1 - 2ª unidade/q9.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_09_Hash_Sondagem_Linear.cpp" -o "final/exércicios/av2/lista_1/q9.out" && "./final/exércicios/av2/lista_1/q9.out"
 
 #include <iostream>
 using namespace std;

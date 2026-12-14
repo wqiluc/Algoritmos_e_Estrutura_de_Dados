@@ -39,4 +39,4 @@
 //    Questão 6 da "lista extra", que usa um vetor de tamanho ímpar.)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_merge_sort/Questao_03_Merge_Sort_Iterativo.cpp" -o "AV2/Sorts/exércicios_merge_sort/q3.out" && "./AV2/Sorts/exércicios_merge_sort/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/merge_sort/Questao_03_Merge_Sort_Iterativo.cpp" -o "final/exércicios/av2/sorts/merge_sort/q3.out" && "./final/exércicios/av2/sorts/merge_sort/q3.out"

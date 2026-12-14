@@ -15,7 +15,7 @@
 // Total de trocas → 2
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_17_Selection_Sort_Contar_Trocas.cpp" -o "AV2/lista 1 - 2ª unidade/q17.out" && "./AV2/lista 1 - 2ª unidade/q17.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_17_Selection_Sort_Contar_Trocas.cpp" -o "final/exércicios/av2/lista_1/q17.out" && "./final/exércicios/av2/lista_1/q17.out"
 
 #include <iostream>
 #include <utility>

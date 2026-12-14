@@ -33,7 +33,7 @@
 // Por que isso é pior para as próximas chaves que caírem em 5, 6 ou 7?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_hash/Questao_01_Hash_Sondagem_Quadratica.cpp" -o "AV2/Buscas/exércicios_hash/q1.out" && "./AV2/Buscas/exércicios_hash/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/hash/Questao_01_Hash_Sondagem_Quadratica.cpp" -o "final/exércicios/av2/buscas/hash/q1.out" && "./final/exércicios/av2/buscas/hash/q1.out"
 
 #include <iostream>
 using namespace std;

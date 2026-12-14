@@ -1,6 +1,6 @@
 <h1 align="center"> 🚀 Aula 08: Ordenação Avançada (Shell, Quick e Merge)</h1>
 
-Resumo da aula + exercícios para treinar. Resolva **no papel** antes de abrir as respostas. Os três usam ideias da [Aula 07](Aula07_Ordenacao_Simples.md) (o Shell é um Insertion "turbinado") e de recursão (Quick e Merge).
+Resumo da aula + exercícios para treinar. Resolva **no papel** antes de abrir as respostas. Os três usam ideias da [Aula 07](../1_sorts_simples/Aula07_Ordenacao_Simples.md) (o Shell é um Insertion "turbinado") e de recursão (Quick e Merge).
 
 📄 Slides: [Aula 08 - Shell, Quick e Merge Sort](<../pdf/Aula 08 - Métodos de Ordenação de Dados Avançados - Shell, Quick, Merge Sort.pdf>)
 
@@ -635,7 +635,7 @@ left = 0, right = 6 → mid = 3. A esquerda fica com **4** e a direita com **3**
 
 ## Parte C: código
 
-Estilo da AV1: **faça todos os tratamentos necessários, não só o caminho feliz.** Os arquivos `.cpp` podem ir em [AV2/c++/](../c++/).
+Estilo da AV1: **faça todos os tratamentos necessários, não só o caminho feliz.** Os arquivos `.cpp` podem ir em [exércicios/av2/](../../exércicios/av2/).
 
 ### Questão 12: Implemente o `merge()`
 

@@ -19,7 +19,7 @@
 // valor 13 → posição 6
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_04_Binaria_Encontrar.cpp" -o "AV2/lista 1 - 2ª unidade/q4.out" && "./AV2/lista 1 - 2ª unidade/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_04_Binaria_Encontrar.cpp" -o "final/exércicios/av2/lista_1/q4.out" && "./final/exércicios/av2/lista_1/q4.out"
 
 #include <iostream>
 using namespace std;

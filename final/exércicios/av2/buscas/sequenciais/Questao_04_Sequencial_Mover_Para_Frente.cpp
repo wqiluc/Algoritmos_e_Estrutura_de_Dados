@@ -31,7 +31,7 @@
 // 2) Em que situação essa técnica PIORA as buscas?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_sequenciais/Questao_04_Sequencial_Mover_Para_Frente.cpp" -o "AV2/Buscas/exércicios_sequenciais/q4.out" && "./AV2/Buscas/exércicios_sequenciais/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sequenciais/Questao_04_Sequencial_Mover_Para_Frente.cpp" -o "final/exércicios/av2/buscas/sequenciais/q4.out" && "./final/exércicios/av2/buscas/sequenciais/q4.out"
 
 #include <iostream>
 using namespace std;

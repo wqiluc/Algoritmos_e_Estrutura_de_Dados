@@ -21,7 +21,7 @@
 // (o 0 começa no fim e só anda 1 casa pra esquerda por passada)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_19_Bubble_Iteracoes.cpp" -o "AV2/lista 1 - 2ª unidade/q19.out" && "./AV2/lista 1 - 2ª unidade/q19.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_19_Bubble_Iteracoes.cpp" -o "final/exércicios/av2/lista_1/q19.out" && "./final/exércicios/av2/lista_1/q19.out"
 
 #include <iostream>
 #include <utility>

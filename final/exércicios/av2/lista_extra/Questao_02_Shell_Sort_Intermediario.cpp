@@ -12,7 +12,7 @@
 // Após gap 1 → 2 3 5 7 9 11 14 16 19
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista extra - 2ª unidade/Questao_02_Shell_Sort_Intermediario.cpp" -o "AV2/lista extra - 2ª unidade/q2.out" && "./AV2/lista extra - 2ª unidade/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_extra/Questao_02_Shell_Sort_Intermediario.cpp" -o "final/exércicios/av2/lista_extra/q2.out" && "./final/exércicios/av2/lista_extra/q2.out"
 
 #include <iostream>
 using namespace std;

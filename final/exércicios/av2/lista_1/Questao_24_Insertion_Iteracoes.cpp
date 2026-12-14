@@ -21,7 +21,7 @@
 // (vetor quase ordenado → a maioria das inserções nem mexe em nada)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_24_Insertion_Iteracoes.cpp" -o "AV2/lista 1 - 2ª unidade/q24.out" && "./AV2/lista 1 - 2ª unidade/q24.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_24_Insertion_Iteracoes.cpp" -o "final/exércicios/av2/lista_1/q24.out" && "./final/exércicios/av2/lista_1/q24.out"
 
 #include <iostream>
 using namespace std;

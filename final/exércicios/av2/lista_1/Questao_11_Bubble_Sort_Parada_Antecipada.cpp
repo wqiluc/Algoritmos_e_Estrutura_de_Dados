@@ -13,7 +13,7 @@
 // Comparações → 9 (o Bubble Sort normal faria 9+8+...+1 = 45)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_11_Bubble_Sort_Parada_Antecipada.cpp" -o "AV2/lista 1 - 2ª unidade/q11.out" && "./AV2/lista 1 - 2ª unidade/q11.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_11_Bubble_Sort_Parada_Antecipada.cpp" -o "final/exércicios/av2/lista_1/q11.out" && "./final/exércicios/av2/lista_1/q11.out"
 
 #include <iostream>
 #include <utility>

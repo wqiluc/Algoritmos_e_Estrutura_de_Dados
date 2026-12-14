@@ -18,7 +18,7 @@
 // intervalo [6, 3]  → 2 valor(es), nos índices: 0 4   (trocou os extremos)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios sala de aula/Questao_04_Sequencial_Intervalo.cpp" -o "AV2/exércicios sala de aula/q4.out" && "./AV2/exércicios sala de aula/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sala_de_aula/Questao_04_Sequencial_Intervalo.cpp" -o "final/exércicios/av2/buscas/sala_de_aula/q4.out" && "./final/exércicios/av2/buscas/sala_de_aula/q4.out"
 
 
 #include <iostream>

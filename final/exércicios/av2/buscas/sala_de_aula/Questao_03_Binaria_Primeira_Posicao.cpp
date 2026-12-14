@@ -14,7 +14,7 @@
 // valor 5  → valor não encontrado no vetor.
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios sala de aula/Questao_03_Binaria_Primeira_Posicao.cpp" -o "AV2/exércicios sala de aula/q3.out" && "./AV2/exércicios sala de aula/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sala_de_aula/Questao_03_Binaria_Primeira_Posicao.cpp" -o "final/exércicios/av2/buscas/sala_de_aula/q3.out" && "./final/exércicios/av2/buscas/sala_de_aula/q3.out"
 
 #include <iostream>
 using namespace std;

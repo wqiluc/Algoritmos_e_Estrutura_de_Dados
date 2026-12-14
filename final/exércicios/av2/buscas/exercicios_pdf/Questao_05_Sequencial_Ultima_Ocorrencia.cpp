@@ -21,7 +21,7 @@
 // valor 8  → -1 (valor não encontrado)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_05_Sequencial_Ultima_Ocorrencia.cpp" -o "AV2/exércicios pdf/q5.out" && "./AV2/exércicios pdf/q5.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_05_Sequencial_Ultima_Ocorrencia.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q5.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q5.out"
 
 #include <iostream>
 using namespace std;

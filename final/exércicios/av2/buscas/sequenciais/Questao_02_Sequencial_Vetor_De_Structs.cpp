@@ -35,7 +35,7 @@
 // Pergunta: a busca por matrícula poderia ser binária? O que precisaria mudar no vetor?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_sequenciais/Questao_02_Sequencial_Vetor_De_Structs.cpp" -o "AV2/Buscas/exércicios_sequenciais/q2.out" && "./AV2/Buscas/exércicios_sequenciais/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sequenciais/Questao_02_Sequencial_Vetor_De_Structs.cpp" -o "final/exércicios/av2/buscas/sequenciais/q2.out" && "./final/exércicios/av2/buscas/sequenciais/q2.out"
 
 #include <iostream>
 #include <string>

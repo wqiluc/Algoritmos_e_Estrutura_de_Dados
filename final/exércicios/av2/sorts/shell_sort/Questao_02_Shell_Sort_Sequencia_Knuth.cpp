@@ -48,4 +48,4 @@
 //    A Knuth ainda ganha? O que isso diz sobre comparar sequências em vetores pequenos?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_shell_sort/Questao_02_Shell_Sort_Sequencia_Knuth.cpp" -o "AV2/Sorts/exércicios_shell_sort/q2.out" && "./AV2/Sorts/exércicios_shell_sort/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/shell_sort/Questao_02_Shell_Sort_Sequencia_Knuth.cpp" -o "final/exércicios/av2/sorts/shell_sort/q2.out" && "./final/exércicios/av2/sorts/shell_sort/q2.out"

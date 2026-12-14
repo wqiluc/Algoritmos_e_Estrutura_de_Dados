@@ -24,4 +24,4 @@
 // valor 40 → -1 (não encontrado), 4 comparações
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_07_Binaria_Contando_Comparacoes.cpp" -o "AV2/exércicios pdf/q7.out" && "./AV2/exércicios pdf/q7.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_07_Binaria_Contando_Comparacoes.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q7.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q7.out"

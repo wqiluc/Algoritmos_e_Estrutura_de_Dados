@@ -15,7 +15,7 @@
 // Vetor final → 9 0 3 2 7 4 1 6 5 8 (ímpares 9 3 7 1 5 não mudaram de lugar)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_14_Insertion_Sort_Apenas_Pares.cpp" -o "AV2/lista 1 - 2ª unidade/q14.out" && "./AV2/lista 1 - 2ª unidade/q14.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_14_Insertion_Sort_Apenas_Pares.cpp" -o "final/exércicios/av2/lista_1/q14.out" && "./final/exércicios/av2/lista_1/q14.out"
 
 #include <iostream>
 using namespace std;

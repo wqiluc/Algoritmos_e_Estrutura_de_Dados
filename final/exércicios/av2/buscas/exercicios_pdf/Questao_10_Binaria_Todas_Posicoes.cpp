@@ -23,4 +23,4 @@
 // valor 7  → valor não encontrado.
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_10_Binaria_Todas_Posicoes.cpp" -o "AV2/exércicios pdf/q10.out" && "./AV2/exércicios pdf/q10.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_10_Binaria_Todas_Posicoes.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q10.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q10.out"

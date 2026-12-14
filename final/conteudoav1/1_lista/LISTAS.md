@@ -166,9 +166,9 @@ void imprimir_lista(No *lista)
 
 <h2 align="left" id="4-implementacao-completa">🧪 4. Implementação completa</h2>
 
-**C** — [`c/Listas.c`](../c/Listas.c)
+**C** — [`Listas.c`](Listas.c)
 
-**C++** — [`c++/Listas.cc`](../c++/Listas.cc)
+**C++** — [`Listas.cc`](Listas.cc)
 
 | Aspecto | C | C++ |
 |---|---|---|
@@ -187,7 +187,7 @@ flowchart LR
     A(["30"]) --> B(["20"]) --> C(["99"]) --> D(["10"]) --> E(["40"]) --> F(["50"]) --> G(["NULL"])
 ```
 
-> 🧠 Sequência do exemplo em [`Listas.c`](../c/Listas.c): insere `10, 20, 30` no início (por isso `30` fica na cabeça), depois `40, 50` no fim, e por fim `99` no meio, logo após o `10`.
+> 🧠 Sequência do exemplo em [`Listas.c`](Listas.c): insere `10, 20, 30` no início (por isso `30` fica na cabeça), depois `40, 50` no fim, e por fim `99` no meio, logo após o `10`.
 
 <h2 align="left" id="6-complexidade-das-operacoes">⚖️ 6. Complexidade das operações</h2>
 

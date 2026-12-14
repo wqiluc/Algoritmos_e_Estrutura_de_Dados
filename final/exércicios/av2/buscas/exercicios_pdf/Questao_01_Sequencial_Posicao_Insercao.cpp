@@ -25,7 +25,7 @@
 // valor 50 → não encontrado, inserir na posição 7 (fim do vetor)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_01_Sequencial_Posicao_Insercao.cpp" -o "AV2/exércicios pdf/q1.out" && "./AV2/exércicios pdf/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_01_Sequencial_Posicao_Insercao.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q1.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q1.out"
 
 #include <iostream>
 using namespace std;

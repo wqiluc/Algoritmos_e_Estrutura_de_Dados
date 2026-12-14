@@ -10,7 +10,7 @@
 > 🌳 Material de apoio das **aulas 04 e 05** — *Árvores e suas generalizações*: o que é uma árvore, terminologia, **árvores binárias**, os três **percursos** (pré-ordem, em-ordem, pós-ordem), **Árvores Binárias de Busca (ABB / BST)** com inserção e remoção, um exercício resolvido passo a passo e um guia de como estudar a estrutura **no papel**.
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.29.17.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.29.17.png" width="620"/>
 </p>
 
 <h2 align="left">🧭 Sumário</h2>
@@ -42,9 +42,9 @@ Uma <i>**árvore**</i> é uma estrutura de dados **hierárquica** e **não-linea
 
 | Estrutura 🏛️ | Organização 📎 | Acesso 🔑 |
 |---|---|---|
-| [Listas](../../exércicios%20-%20aula%2003/md/LISTAS.MD) | Linear | Sequencial |
-| [Pilhas](../../exércicios%20-%20aula%2003/md/PILHAS.MD) | Linear (LIFO - Last In, First Out) | Só pelo topo |
-| [Filas](../../exércicios%20-%20aula%2003/md/FILAS.md) | Linear (FIFO - First In, First Out) | Só pelas extremidades |
+| [Listas](../1_lista/LISTAS.md) | Linear | Sequencial |
+| [Pilhas](../3_pilha/PILHAS.md) | Linear (LIFO - Last In, First Out) | Só pelo topo |
+| [Filas](../2_fila/FILAS.md) | Linear (FIFO - First In, First Out) | Só pelas extremidades |
 | **Árvores** | <mark><span style="background-color: white; color:#22c55e">**Hierárquica**</span></mark> | Da raiz para os filhos, nível a nível |
 
 Árvores binárias (foco desta aula) são um **caso particular** de árvore, em que cada nó tem **no máximo 2 filhos**. Uma árvore "geral" (a *generalização* do título da aula) pode ter qualquer número de filhos por nó — como a estrutura de pastas do seu computador.
@@ -56,7 +56,7 @@ Usos comuns em computação:
 - 🔍 e muitas outras (índices de banco de dados, compiladores, IA, etc. — ver [seção 11](#11-onde-arvores-aparecem)).
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.29.41.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.29.41.png" width="620"/>
 </p>
 
 <h2 align="left" id="2-terminologia">📖 2. Terminologia</h2>
@@ -87,7 +87,7 @@ graph TD
 > ⚠️ **Regra importante:** não é possível conectar a raiz **direto** a uma folha, a menos que a árvore tenha **nível 1** (ou seja, apenas raiz + folhas diretas). Cada nó intermediário é, ele mesmo, uma sub-árvore.
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.29.56.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.29.56.png" width="620"/>
 </p>
 
 <h2 align="left" id="3-arvores-binarias">🔬 3. Árvores binárias — anatomia e criação de nós</h2>
@@ -117,10 +117,10 @@ No* novoNo(int valor)
 }
 ```
 
-> 💡 Esse padrão — alocar, inicializar campos, `return` — é o mesmo usado ao criar nós de [listas](../../exércicios%20-%20aula%2003/md/LISTAS.MD) e [pilhas](../../exércicios%20-%20aula%2003/md/PILHAS.MD); a diferença é que aqui existem **dois** ponteiros de continuação em vez de um só (`prox`).
+> 💡 Esse padrão — alocar, inicializar campos, `return` — é o mesmo usado ao criar nós de [listas](../1_lista/LISTAS.md) e [pilhas](../3_pilha/PILHAS.md); a diferença é que aqui existem **dois** ponteiros de continuação em vez de um só (`prox`).
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.30.20.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.30.20.png" width="620"/>
 </p>
 
 <h2 align="left" id="4-percursos-em-arvores">🧭 4. Percursos em árvores</h2>
@@ -162,7 +162,7 @@ flowchart TD
 Resultado/Output: `A, B, D, F, C, G, E`
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.30.42.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.30.42.png" width="620"/>
 </p>
 
 <h3 align="left" id="42-em-ordem">4.2 Em-ordem</h3>
@@ -196,7 +196,7 @@ Resultado/Output: `D, B, F, A, G, C, E`
 > 💡 Em uma **ABB**, o percurso em-ordem sempre devolve os valores em **ordem crescente** — é a forma mais rápida de checar, no papel, se você montou a árvore corretamente (ver [seção 7](#7-exercicio-resolvido)).
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.30.50.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.30.50.png" width="620"/>
 </p>
 
 <h3 align="left" id="43-pos-ordem">4.3 Pós-ordem</h3>
@@ -228,13 +228,13 @@ flowchart TD
 Resultado/Output: `D, F, B, G, C, E, A`
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.31.03.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.31.03.png" width="620"/>
 </p>
 
 <h2 align="left" id="5-abb">🔎 5. Árvores Binárias de Busca (ABB / BST)</h2>
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.33.27.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.33.27.png" width="620"/>
 </p>
 
 Uma **Árvore Binária de Busca** (*Binary Search Tree*) é uma árvore binária com uma regra extra de organização, que a torna eficiente para buscas:
@@ -259,7 +259,7 @@ graph TD
 > 💡 É essa regra ("menor à esquerda, maior à direita") que faz o percurso **em-ordem** devolver os elementos ordenados — e é por isso que a busca em uma ABB balanceada custa **O(log n)** em vez de **O(n)**: a cada comparação, metade da árvore é descartada, igual a uma busca binária em vetor.
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.33.36.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.33.36.png" width="620"/>
 </p>
 
 <h2 align="left" id="6-insercao-na-abb">➕ 6. Inserção na ABB</h2>
@@ -272,7 +272,7 @@ A inserção segue **exatamente a mesma lógica da busca**:
 4. O processo se repete até achar uma posição **vazia**.
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.33.57.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.33.57.png" width="620"/>
 </p>
 
 ```cpp
@@ -303,13 +303,13 @@ No* inserir(No* raiz_arvore, int valor)
 > ⚠️ **Ponto-chave:** cada chamada recursiva **reatribui** o ponteiro (`raiz_arvore->esquerda_arvore = inserir(...)`). Esquecer essa atribuição é a armadilha nº 1 — a árvore fica com o mesmo formato de antes, como se nada tivesse sido inserido (ver [seção 12](#12-armadilhas-comuns)).
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.34.04.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.34.04.png" width="620"/>
 </p>
 
 <h2 align="left" id="7-exercicio-resolvido">🧪 7. Exercício resolvido — montando uma ABB do zero</h2>
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.33.45.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.33.45.png" width="620"/>
 </p>
 
 **Enunciado:** monte a Árvore Binária de Busca para os elementos, na ordem de inserção:
@@ -405,7 +405,7 @@ A remoção é a operação mais delicada, porque **três casos** podem acontece
 | 3️⃣ | Nó com **dois filhos** | Substitui pelo **sucessor** (o menor valor da sub-árvore direita), depois remove o sucessor de onde ele estava |
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.34.12.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.34.12.png" width="620"/>
 </p>
 
 ```cpp
@@ -472,12 +472,12 @@ No* remover(No* raiz_arvore, int valor)
 ```
 
 <p align="center">
-  <img src="../../img/Captura%20de%20Tela%202026-09-02%20às%2016.34.21.png" width="620"/>
+  <img src="img/Captura%20de%20Tela%202026-09-02%20às%2016.34.21.png" width="620"/>
 </p>
 
 <h2 align="left" id="9-exemplo-pratico">💻 9. Exemplo prático do repositório — <code>ABB_InserirRemover.cpp</code></h2>
 
-O arquivo [`cpp/ABB_InserirRemover.cpp`](../cpp/ABB_InserirRemover.cpp) implementa tudo isso em C++ e demonstra **os três casos de remoção na mesma execução**: insere `50, 30, 70, 20, 40, 60, 80` e depois remove `20` (sem filhos), `30` (um filho) e `50` (dois filhos).
+O arquivo [`Árvore_Binária_de_Busca_InserirRemover.cpp`](<Árvore_Binária_de_Busca_InserirRemover.cpp>) implementa tudo isso em C++ e demonstra **os três casos de remoção na mesma execução**: insere `50, 30, 70, 20, 40, 60, 80` e depois remove `20` (sem filhos), `30` (um filho) e `50` (dois filhos).
 
 **Árvore após todas as inserções:**
 
@@ -574,20 +574,20 @@ graph TD
 6. **Ativação de memória (active recall):** depois de resolver um exercício, cubra o papel e tente redesenhar a árvore final de cabeça, só com a sequência de inserção. Comparar o resultado é o que fixa o padrão.
 7. **Sempre marque o nível de cada nó** (0, 1, 2...) e calcule a altura final — isso cria o hábito de perceber quando uma árvore está degenerando, que é o erro conceitual mais cobrado em prova.
 8. **Desenhe árvores "armadilha"** de propósito: insira uma sequência já ordenada (ex.: `1, 2, 3, 4, 5`) e veja no papel como ela vira uma "lista disfarçada" — sentir isso na mão ajuda a entender por que existe árvore balanceada.
-9. **Revise com os PDFs do repositório:** [`Exercicios para AV1.pdf`](../../pdf/Exercicios%20para%20AV1.pdf) e [`Simulado.pdf`](../../pdf/Simulado.pdf) trazem listas de exercícios — refaça-os no papel primeiro, só depois confira/implemente no código.
+9. **Revise com os PDFs do repositório:** [`Exercicios para AV1.pdf`](../../exércicios/av1/pdf/Exercicios%20para%20AV1.pdf) e [`Simulado.pdf`](../../exércicios/av1/pdf/Simulado.pdf) trazem listas de exercícios — refaça-os no papel primeiro, só depois confira/implemente no código.
 10. **Estude em blocos curtos (Pomodoro):** 25 min desenhando árvores + 5 min de pausa rende mais do que uma sessão longa, porque cada exercício exige atenção total às comparações.
 
 <h2 align="left" id="14-implementacao-completa">📄 14. Implementação completa e materiais de apoio</h2>
 
-**C++** — [`cpp/ABB_InserirRemover.cpp`](../cpp/ABB_InserirRemover.cpp) — inserção, busca, remoção (3 casos) e percurso em-ordem, com exemplo executável em `main()`.
+**C++** — [`Árvore_Binária_de_Busca_InserirRemover.cpp`](<Árvore_Binária_de_Busca_InserirRemover.cpp>) — inserção, busca, remoção (3 casos) e percurso em-ordem, com exemplo executável em `main()`.
 
 | Material 📚 | Local 📍 |
 |---|---|
-| 📊 Slides — Aula 04 | [`pdf/Aula 04 - Árvores e suas generalizações...pdf`](../../pdf/Aula%2004%20-%20Árvores%20e%20suas%20generalizações%20árvores%20binárias,%20árvores%20de%20busca.pdf) |
-| 📊 Slides — Aula 05 | [`pdf/Aula 05 - Árvores e suas generalizações...pdf`](../../pdf/Aula%2005%20-%20Árvores%20e%20suas%20generalizações%20árvores%20binárias,%20árvores%20de%20busca.pdf) |
-| 📝 Exercícios para AV1 | [`pdf/Exercicios para AV1.pdf`](../../pdf/Exercicios%20para%20AV1.pdf) |
-| 🧪 Simulado | [`pdf/Simulado.pdf`](../../pdf/Simulado.pdf) |
-| 💻 Código-fonte da ABB | [`cpp/ABB_InserirRemover.cpp`](../cpp/ABB_InserirRemover.cpp) |
+| 📊 Slides — Aula 04 | [`pdf/Aula 04 - Árvores e suas generalizações...pdf`](../pdf/Aula%2004%20-%20Árvores%20e%20suas%20generalizações%20árvores%20binárias,%20árvores%20de%20busca.pdf) |
+| 📊 Slides — Aula 05 | [`pdf/Aula 05 - Árvores e suas generalizações...pdf`](../pdf/Aula%2005%20-%20Árvores%20e%20suas%20generalizações%20árvores%20binárias,%20árvores%20de%20busca.pdf) |
+| 📝 Exercícios para AV1 | [`pdf/Exercicios para AV1.pdf`](../../exércicios/av1/pdf/Exercicios%20para%20AV1.pdf) |
+| 🧪 Simulado | [`pdf/Simulado.pdf`](../../exércicios/av1/pdf/Simulado.pdf) |
+| 💻 Código-fonte da ABB | [`Árvore_Binária_de_Busca_InserirRemover.cpp`](<Árvore_Binária_de_Busca_InserirRemover.cpp>) |
 
 | Aspecto 🔧 | C (slides) 📘 | C++ (repositório) 💻 |
 |---|---|---|

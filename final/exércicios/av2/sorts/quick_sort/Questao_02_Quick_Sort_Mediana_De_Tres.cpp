@@ -40,4 +40,4 @@
 // Os números mudam? (deve dar de novo 45 e 9 contra 19 e 3)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_quick_sort/Questao_02_Quick_Sort_Mediana_De_Tres.cpp" -o "AV2/Sorts/exércicios_quick_sort/q2.out" && "./AV2/Sorts/exércicios_quick_sort/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/quick_sort/Questao_02_Quick_Sort_Mediana_De_Tres.cpp" -o "final/exércicios/av2/sorts/quick_sort/q2.out" && "./final/exércicios/av2/sorts/quick_sort/q2.out"

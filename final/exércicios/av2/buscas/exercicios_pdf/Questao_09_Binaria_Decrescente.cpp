@@ -22,4 +22,4 @@
 // valor 100 → -1 (valor não encontrado)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_09_Binaria_Decrescente.cpp" -o "AV2/exércicios pdf/q9.out" && "./AV2/exércicios pdf/q9.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_09_Binaria_Decrescente.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q9.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q9.out"

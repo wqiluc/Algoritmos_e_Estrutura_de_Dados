@@ -19,7 +19,7 @@
 // valor 4 → 0 vezes (não aparece no vetor)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_03_Sequencial_Contar_Ocorrencias.cpp" -o "AV2/exércicios pdf/q3.out" && "./AV2/exércicios pdf/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_03_Sequencial_Contar_Ocorrencias.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q3.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q3.out"
 
 #include <iostream>
 using namespace std;

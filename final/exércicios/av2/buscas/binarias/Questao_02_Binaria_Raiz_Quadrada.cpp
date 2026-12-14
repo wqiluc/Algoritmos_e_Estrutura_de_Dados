@@ -35,7 +35,7 @@
 // E quantos faria testando x = 0, 1, 2, ... até passar?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_binárias/Questao_02_Binaria_Raiz_Quadrada.cpp" -o "AV2/Buscas/exércicios_binárias/q2.out" && "./AV2/Buscas/exércicios_binárias/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/binarias/Questao_02_Binaria_Raiz_Quadrada.cpp" -o "final/exércicios/av2/buscas/binarias/q2.out" && "./final/exércicios/av2/buscas/binarias/q2.out"
 
 #include <iostream>
 using namespace std;

@@ -35,7 +35,7 @@
 // valor 20 → não encontrado    (4 passos: 15, 25, 18, 21)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_binárias/Questao_03_Binaria_Matriz_Ordenada.cpp" -o "AV2/Buscas/exércicios_binárias/q3.out" && "./AV2/Buscas/exércicios_binárias/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/binarias/Questao_03_Binaria_Matriz_Ordenada.cpp" -o "final/exércicios/av2/buscas/binarias/q3.out" && "./final/exércicios/av2/buscas/binarias/q3.out"
 
 #include <iostream>
 using namespace std;

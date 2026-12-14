@@ -30,5 +30,5 @@
 //    e você ordenou por nota. Como ficaram os empatados em cada algoritmo?)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_merge_sort/Questao_01_Merge_Sort_Structs_Estavel.cpp" -o "AV2/Sorts/exércicios_merge_sort/q1.out" && "./AV2/Sorts/exércicios_merge_sort/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/merge_sort/Questao_01_Merge_Sort_Structs_Estavel.cpp" -o "final/exércicios/av2/sorts/merge_sort/q1.out" && "./final/exércicios/av2/sorts/merge_sort/q1.out"
 

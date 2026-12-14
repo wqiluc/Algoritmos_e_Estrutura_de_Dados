@@ -28,4 +28,4 @@
 // deslocamentos, enquanto o Insertion puro fez 22?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_shell_sort/Questao_01_Shell_Sort_Contando_Deslocamentos.cpp" -o "AV2/Sorts/exércicios_shell_sort/q1.out" && "./AV2/Sorts/exércicios_shell_sort/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/shell_sort/Questao_01_Shell_Sort_Contando_Deslocamentos.cpp" -o "final/exércicios/av2/sorts/shell_sort/q1.out" && "./final/exércicios/av2/sorts/shell_sort/q1.out"

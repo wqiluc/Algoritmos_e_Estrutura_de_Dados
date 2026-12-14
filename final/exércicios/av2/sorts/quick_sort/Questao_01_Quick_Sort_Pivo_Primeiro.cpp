@@ -32,4 +32,4 @@
 // do pivô no último?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_quick_sort/Questao_01_Quick_Sort_Pivo_Primeiro.cpp" -o "AV2/Sorts/exércicios_quick_sort/q1.out" && "./AV2/Sorts/exércicios_quick_sort/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/quick_sort/Questao_01_Quick_Sort_Pivo_Primeiro.cpp" -o "final/exércicios/av2/sorts/quick_sort/q1.out" && "./final/exércicios/av2/sorts/quick_sort/q1.out"

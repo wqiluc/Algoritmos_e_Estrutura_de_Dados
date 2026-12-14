@@ -408,7 +408,7 @@ Exemplo: uma lista de alunos já em ordem **alfabética** que você quer ordenar
 
 ## Parte C: código
 
-Estilo da AV1: **faça todos os tratamentos necessários, não só o caminho feliz.** Os arquivos `.cpp` podem ir em [AV2/c++/](../c++/).
+Estilo da AV1: **faça todos os tratamentos necessários, não só o caminho feliz.** Os arquivos `.cpp` podem ir em [exércicios/av2/](../../exércicios/av2/).
 
 ### Questão 8: Bubble Sort otimizado
 

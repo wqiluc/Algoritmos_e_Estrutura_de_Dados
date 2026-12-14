@@ -16,7 +16,7 @@
 // valor 7  → -1 (já existe, não precisa ser inserido)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios sala de aula/Questao_02_Binaria_Posicao_Insercao.cpp" -o "AV2/exércicios sala de aula/q2.out" && "./AV2/exércicios sala de aula/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sala_de_aula/Questao_02_Binaria_Posicao_Insercao.cpp" -o "final/exércicios/av2/buscas/sala_de_aula/q2.out" && "./final/exércicios/av2/buscas/sala_de_aula/q2.out"
 
 #include <iostream>
 using namespace std;

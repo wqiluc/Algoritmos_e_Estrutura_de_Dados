@@ -15,7 +15,7 @@
 // valor 3 → valor não encontrado!
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios sala de aula/Questao_01_Sequencial_Todas_Posicoes.cpp" -o "AV2/exércicios sala de aula/q1.out" && "./AV2/exércicios sala de aula/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sala_de_aula/Questao_01_Sequencial_Todas_Posicoes.cpp" -o "final/exércicios/av2/buscas/sala_de_aula/q1.out" && "./final/exércicios/av2/buscas/sala_de_aula/q1.out"
 
 #include <iostream>
 using namespace std;

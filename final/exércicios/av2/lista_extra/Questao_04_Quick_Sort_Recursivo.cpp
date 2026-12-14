@@ -16,7 +16,7 @@
 // Pivô 11 → posição 8: 2 3 5 5 6 7 8 9 11
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista extra - 2ª unidade/Questao_04_Quick_Sort_Recursivo.cpp" -o "AV2/lista extra - 2ª unidade/q4.out" && "./AV2/lista extra - 2ª unidade/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_extra/Questao_04_Quick_Sort_Recursivo.cpp" -o "final/exércicios/av2/lista_extra/q4.out" && "./final/exércicios/av2/lista_extra/q4.out"
 
 #include <iostream>
 #include <utility>

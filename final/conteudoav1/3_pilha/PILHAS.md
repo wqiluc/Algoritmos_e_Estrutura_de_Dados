@@ -49,7 +49,7 @@ flowchart BT
     D --> E(["push('o') — 5️⃣ topo, primeiro a sair 🔝"])
 ```
 
-> 💡 Essa é a mesma lógica por trás da **pilha de chamadas (call stack)** de funções recursivas — ver [`FUNÇÕES_Recursivas_e_Iterativas.md`](../../exércicios%20-%20aula%2002/.md/FUNÇÕES_Recursivas_e_Iterativas.md).
+> 💡 Essa é a mesma lógica por trás da **pilha de chamadas (call stack)** de funções recursivas.
 
 <h2 align="left" id="3-anatomia-de-um-no-da-pilha">🔬 3. Anatomia de um nó da pilha</h2>
 
@@ -143,9 +143,9 @@ flowchart TD
 
 <h2 align="left" id="6-implementacao-completa">📄 6. Implementação completa</h2>
 
-**C** — [`c/Pilhas.c`](../c/Pilhas.c)
+**C** — [`Pilhas.c`](Pilhas.c)
 
-**C++** — [`c++/Pilhas.cc`](../c++/Pilhas.cc)
+**C++** — [`Pilhas.cc`](Pilhas.cc)
 
 | Aspecto | C | C++ |
 |---|---|---|

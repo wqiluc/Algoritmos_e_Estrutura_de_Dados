@@ -37,4 +37,4 @@
 // para não contar inversões a mais?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_merge_sort/Questao_02_Merge_Sort_Contar_Inversoes.cpp" -o "AV2/Sorts/exércicios_merge_sort/q2.out" && "./AV2/Sorts/exércicios_merge_sort/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/merge_sort/Questao_02_Merge_Sort_Contar_Inversoes.cpp" -o "final/exércicios/av2/sorts/merge_sort/q2.out" && "./final/exércicios/av2/sorts/merge_sort/q2.out"

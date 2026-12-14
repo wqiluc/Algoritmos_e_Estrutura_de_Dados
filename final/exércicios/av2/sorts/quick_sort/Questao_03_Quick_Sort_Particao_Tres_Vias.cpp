@@ -36,4 +36,4 @@
 //    partições (deve dar 9). De onde vem a diferença?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Sorts/exércicios_quick_sort/Questao_03_Quick_Sort_Particao_Tres_Vias.cpp" -o "AV2/Sorts/exércicios_quick_sort/q3.out" && "./AV2/Sorts/exércicios_quick_sort/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/sorts/quick_sort/Questao_03_Quick_Sort_Particao_Tres_Vias.cpp" -o "final/exércicios/av2/sorts/quick_sort/q3.out" && "./final/exércicios/av2/sorts/quick_sort/q3.out"

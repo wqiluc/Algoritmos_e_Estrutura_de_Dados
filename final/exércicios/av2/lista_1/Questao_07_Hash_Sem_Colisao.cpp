@@ -23,7 +23,7 @@
 // Buscar 15 → posição 5 | Buscar 25, 35, 45, 55 → -1
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_07_Hash_Sem_Colisao.cpp" -o "AV2/lista 1 - 2ª unidade/q7.out" && "./AV2/lista 1 - 2ª unidade/q7.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_07_Hash_Sem_Colisao.cpp" -o "final/exércicios/av2/lista_1/q7.out" && "./final/exércicios/av2/lista_1/q7.out"
 
 #include <iostream>
 using namespace std;

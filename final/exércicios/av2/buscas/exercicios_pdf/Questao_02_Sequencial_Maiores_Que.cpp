@@ -21,7 +21,7 @@
 // valor 41 → nenhum elemento maior que 41.
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_02_Sequencial_Maiores_Que.cpp" -o "AV2/exércicios pdf/q2.out" && "./AV2/exércicios pdf/q2.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_02_Sequencial_Maiores_Que.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q2.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q2.out"
 
 
 #include <iostream>

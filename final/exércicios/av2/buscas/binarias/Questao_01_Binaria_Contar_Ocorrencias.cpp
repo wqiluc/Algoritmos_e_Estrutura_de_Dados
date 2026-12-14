@@ -35,7 +35,7 @@
 // "espalhar" para os lados). Qual é melhor quando o valor se repete MUITAS vezes?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_binárias/Questao_01_Binaria_Contar_Ocorrencias.cpp" -o "AV2/Buscas/exércicios_binárias/q1.out" && "./AV2/Buscas/exércicios_binárias/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/binarias/Questao_01_Binaria_Contar_Ocorrencias.cpp" -o "final/exércicios/av2/buscas/binarias/q1.out" && "./final/exércicios/av2/buscas/binarias/q1.out"
 
 #include <iostream>
 using namespace std;

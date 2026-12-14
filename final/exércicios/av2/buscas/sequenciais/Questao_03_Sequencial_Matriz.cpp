@@ -30,7 +30,7 @@
 // Pergunta: no pior caso, quantas comparações a busca faz numa matriz L x C?
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_sequenciais/Questao_03_Sequencial_Matriz.cpp" -o "AV2/Buscas/exércicios_sequenciais/q3.out" && "./AV2/Buscas/exércicios_sequenciais/q3.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/sequenciais/Questao_03_Sequencial_Matriz.cpp" -o "final/exércicios/av2/buscas/sequenciais/q3.out" && "./final/exércicios/av2/buscas/sequenciais/q3.out"
 
 #include <iostream>
 using namespace std;

@@ -11,7 +11,7 @@
 // valor 25 → encontrado na posição 2 (3 comparações: 15, 8, 25)
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_01_Sequencial_Encontrar.cpp" -o "AV2/lista 1 - 2ª unidade/q1.out" && "./AV2/lista 1 - 2ª unidade/q1.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_01_Sequencial_Encontrar.cpp" -o "final/exércicios/av2/lista_1/q1.out" && "./final/exércicios/av2/lista_1/q1.out"
 
 #include <iostream>
 using namespace std;

@@ -20,7 +20,7 @@
 // Iteração 9 (insere 0) → 0 1 2 3 4 5 6 7 8 9
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista 1 - 2ª unidade/Questao_23_Insertion_Iteracoes.cpp" -o "AV2/lista 1 - 2ª unidade/q23.out" && "./AV2/lista 1 - 2ª unidade/q23.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_1/Questao_23_Insertion_Iteracoes.cpp" -o "final/exércicios/av2/lista_1/q23.out" && "./final/exércicios/av2/lista_1/q23.out"
 
 #include <iostream>
 using namespace std;

@@ -42,4 +42,4 @@
 // {1, 2, 3, 4}                  → índice 0 (não foi rotacionado)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/Buscas/exércicios_binárias/Questao_04_Binaria_Vetor_Rotacionado.cpp" -o "AV2/Buscas/exércicios_binárias/q4.out" && "./AV2/Buscas/exércicios_binárias/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/binarias/Questao_04_Binaria_Vetor_Rotacionado.cpp" -o "final/exércicios/av2/buscas/binarias/q4.out" && "./final/exércicios/av2/buscas/binarias/q4.out"

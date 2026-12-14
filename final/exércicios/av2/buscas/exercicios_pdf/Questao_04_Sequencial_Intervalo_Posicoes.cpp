@@ -24,7 +24,7 @@
 // intervalo [0, 10]           → intervalo inválido!
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/exércicios pdf/Questao_04_Sequencial_Intervalo_Posicoes.cpp" -o "AV2/exércicios pdf/q4.out" && "./AV2/exércicios pdf/q4.out"
+// g++ -std=c++17 "final/exércicios/av2/buscas/exercicios_pdf/Questao_04_Sequencial_Intervalo_Posicoes.cpp" -o "final/exércicios/av2/buscas/exercicios_pdf/q4.out" && "./final/exércicios/av2/buscas/exercicios_pdf/q4.out"
 
 #include <iostream>
 using namespace std;

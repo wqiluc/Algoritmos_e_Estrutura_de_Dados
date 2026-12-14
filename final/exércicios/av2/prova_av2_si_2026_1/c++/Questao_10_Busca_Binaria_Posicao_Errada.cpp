@@ -52,10 +52,10 @@
 // Pergunta (é o item a): por que a versão bugada acerta algumas contas e erra
 // outras? Rastreie inicio, fim e meio para a conta 1084.
 //
-// Resposta: revisaoAV2/md/Prova_AV2_SI_2026_1_Respostas.md
+// Resposta: final/exércicios/av2/prova_av2_si_2026_1/md/Prova_AV2_SI_2026_1_Respostas.md
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "revisaoAV2/c++/Questao_10_Busca_Binaria_Posicao_Errada.cpp" -o "revisaoAV2/c++/q10.out" && "./revisaoAV2/c++/q10.out"
+// g++ -std=c++17 "final/exércicios/av2/prova_av2_si_2026_1/c++/Questao_10_Busca_Binaria_Posicao_Errada.cpp" -o "final/exércicios/av2/prova_av2_si_2026_1/c++/q10.out" && "./final/exércicios/av2/prova_av2_si_2026_1/c++/q10.out"
 
 
 // a)

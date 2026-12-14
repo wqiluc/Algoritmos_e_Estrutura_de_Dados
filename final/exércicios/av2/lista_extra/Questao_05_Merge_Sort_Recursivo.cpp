@@ -17,7 +17,7 @@
 // 2 3 5 6 8 9 11 14
 
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "AV2/lista extra - 2ª unidade/Questao_05_Merge_Sort_Recursivo.cpp" -o "AV2/lista extra - 2ª unidade/q5.out" && "./AV2/lista extra - 2ª unidade/q5.out"
+// g++ -std=c++17 "final/exércicios/av2/lista_extra/Questao_05_Merge_Sort_Recursivo.cpp" -o "final/exércicios/av2/lista_extra/q5.out" && "./final/exércicios/av2/lista_extra/q5.out"
 
 #include <iostream>
 using namespace std;
