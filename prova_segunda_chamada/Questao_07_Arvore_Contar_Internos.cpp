@@ -26,7 +26,7 @@
 //   So a raiz       -> 0 (esperado 0)
 //
 // Compilar e rodar (a partir da raiz do repositório):
-// g++ -std=c++17 "final/prova_segunda_chamada/Questao_07_Arvore_Contar_Internos.cpp" -o "final/prova_segunda_chamada/q07.out" && "./final/prova_segunda_chamada/q07.out"
+// g++ -std=c++17 "prova_segunda_chamada/Questao_07_Arvore_Contar_Internos.cpp" -o "prova_segunda_chamada/q07.out" && "./prova_segunda_chamada/q07.out"
 
 #include <iostream>
 using namespace std;
@@ -53,21 +53,7 @@ NoArv* criarNo(int valor)
 
 int contarInternos(NoArv* raiz)
 {
-
-    int cont = 0;
-
-    if (raiz != nullptr)
-    {
-        if (raiz->esq != nullptr || raiz->dir != nullptr)
-        {
-            cont++;
-        }
-
-        cont += contarInternos(raiz->esq);
-        cont += contarInternos(raiz->dir);
-    }
-
-    return cont;
+    // sua resposta aqui
 }
 
 // ============================================================================
@@ -92,49 +78,3 @@ int main()
 
     return 0;
 }
-
-// ============================================================================
-// GABARITO (só olhe depois de fazer!)
-// ============================================================================
-//
-// Solução do professor (igual ao PDF do gabarito):
-//
-// int contarInternos(NoArv *raiz){
-//     if(raiz==NULL) return 0;
-//     int atual=(raiz->esq!=NULL || raiz->dir!=NULL)?1:0;
-//     return atual+
-//            contarInternos(raiz->esq)+
-//            contarInternos(raiz->dir);
-// }
-//
-// Como pensar:
-// - Caso base: árvore vazia (NULL) tem 0 nós internos.
-// - O nó atual vale 1 se tiver filho na esquerda OU na direita. Se não tiver
-//   nenhum, é folha e vale 0.
-// - Resposta = o atual + internos da subárvore esquerda + internos da direita.
-//
-// Cuidado: é || (pelo menos 1 filho), não && (os dois filhos). Com && o 70 e o
-// 20 da árvore de teste ficariam de fora e daria 2 em vez de 4.
-//
-// Para conferir no papel: internos = total de nós − folhas.
-// Na árvore de teste: 7 − 3 = 4.
-//
-// ----------------------------------------------------------------------------
-// A mesma ideia no estilo do contagemDeNos da COLA_FINAL (acumulador `cont`).
-// Chamada: contagemDeNosInternos(raiz, 0)
-//
-// int contagemDeNosInternos(NoArv* raiz_arvore, int cont)
-// {
-//     if (!raiz_arvore)
-//     {
-//         return cont;
-//     }
-//
-//     if (raiz_arvore->esq || raiz_arvore->dir)
-//     {
-//         cont++;
-//     }
-//     cont = contagemDeNosInternos(raiz_arvore->esq, cont);
-//     cont = contagemDeNosInternos(raiz_arvore->dir, cont);
-//     return cont;
-// }
