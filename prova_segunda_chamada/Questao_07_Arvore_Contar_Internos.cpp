@@ -1,3 +1,4 @@
+// NOTA: 1,2 / 1,5 (nota da tentativa; o código abaixo já está corrigido)
 // QUESTÃO 07 – Árvores Binárias: contar nós internos (1,5)
 // Crie uma função RECURSIVA para contar quantos nós são internos (têm pelo
 // menos 1 filho). (apenas função)
@@ -53,7 +54,22 @@ NoArv* criarNo(int valor)
 
 int contarInternos(NoArv* raiz)
 {
-    // sua resposta aqui
+    int cont = 0; // CORRIGIDO: faltava o = 0
+
+    if (raiz == nullptr)
+    {
+        return 0;
+    }
+
+    if (raiz->dir != nullptr || raiz->esq != nullptr)
+    {
+        cont++;
+    }
+
+    cont += contarInternos(raiz->dir);
+    cont += contarInternos(raiz->esq);
+
+    return cont;
 }
 
 // ============================================================================
