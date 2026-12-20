@@ -1,3 +1,4 @@
+// NOTA: 0,6 / 1,0 (nota da tentativa; a tabela abaixo já está corrigida)
 // QUESTÃO 04 – Pilha e fila: operações (1,0)
 //
 // A pilha é uma estrutura de dados do tipo LIFO (Last In, First Out): as
@@ -24,15 +25,20 @@
 // ============================================================================
 //
 // Operação                           F (início → fim)       P (topo → base)
-// enfileirar 3, 7, 1, 9           →
-// x = desenfileirar; empilhar x   →
-// x = desenfileirar; empilhar x   →
-// empilhar 5                      →
-// x = desempilhar; enfileirar x   →
-// x = desenfileirar; empilhar x   →
+// enfileirar 3, 7, 1, 9           →  3 7 1 9                (vazia)
+// x = desenfileirar; empilhar x   →  7 1 9                  3
+// x = desenfileirar; empilhar x   →  1 9                    7 3
+// empilhar 5                      →  1 9                    5 7 3
+// x = desempilhar; enfileirar x   →  1 9 5                  7 3
+// x = desenfileirar; empilhar x   →  9 5                    1 7 3
+//
+// CORRIGIDO: da 3ª linha em diante. desenfileirar SEMPRE tira do início da F
+// (o 7 sai da F e vai para o topo da P); empilhar 5 mexe só na P, não na F;
+// desempilhar tira o topo da P (o 5) e ele entra no FIM da F; por último sai
+// o 1 do início da F e vai para o topo da P. P final (topo → base): 1, 7, 3.
 //
 // (   ) 5, 7, 3
-// (   ) 1, 7, 3
+// (x) 1, 7, 3
 // (   ) 3, 7, 1
 // (   ) 5, 1, 9
 // (   ) nenhuma das anteriores

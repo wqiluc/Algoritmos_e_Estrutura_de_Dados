@@ -1,4 +1,3 @@
-// NOTA: 1,0 / 1,0
 // QUESTÃO 01 – Bubble Sort (1,0)
 // Ordene o vetor: [9, 4, 10, 3, 6, 8, 5, 2, 7, 1] utilizando o algoritmo
 // Bubble Sort.
@@ -17,14 +16,14 @@
 // SUA RESOLUÇÃO
 // ============================================================================
 //
-// Passada 1 → 4 9 3 6 8 5 2 7 1 10
-// Passada 2 → 4 3 6 8 5 2 7 1 9 10
-// Passada 3 → 3 4 6 5 2 7 1 8 9 10
-// Passada 4 → 3 4 5 2 6 1 7 8 9 10
-// Passada 5 → 3 4 2 5 1 6 7 8 9 10
-// Passada 6 → 3 2 4 1 5 6 7 8 9 10
-// Passada 7 → 2 3 1 4 5 6 7 8 9 10
-// Passada 8 → 2 1 3 4 5 6 7 8 9 10
-// Passada 9 → 1 2 3 4 5 6 7 8 9 10
+// Passada 1 →
+// Passada 2 →
+// Passada 3 →
+// Passada 4 →
+// Passada 5 →
+// Passada 6 →
+// Passada 7 →
+// Passada 8 →
+// Passada 9 →
 //
-// Vetor final → [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+// Vetor final →

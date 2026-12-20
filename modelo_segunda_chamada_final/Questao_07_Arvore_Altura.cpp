@@ -1,3 +1,4 @@
+// NOTA: 1,5 / 1,5
 // QUESTÃO 07 – Árvores Binárias: altura (1,5)
 // Crie uma função RECURSIVA que retorne a altura de uma árvore binária
 // (considere que a árvore vazia tem altura 0 e que uma árvore só com a raiz
@@ -54,7 +55,23 @@ NoArv* criarNo(int valor)
 
 int alturaArvore(NoArv* raiz)
 {
-    // sua resposta aqui
+    if (raiz == nullptr)
+    {
+        return 0;
+    }
+
+    int altDIR, altESQ;
+    altDIR = alturaArvore(raiz->dir);
+    altESQ = alturaArvore(raiz->esq);
+
+    if (altDIR>altESQ)
+    {
+        return 1+altDIR;
+    }
+    else
+    {
+        return 1+altESQ;
+    }
 }
 
 
