@@ -1,4 +1,3 @@
-// NOTA: 1.5 / 1.5 (a e c no papel; os 3 percursos da b estão certos e a pré-ordem confirma o desenho da a)
 // QUESTÃO 03 – Árvore binária de busca no papel (1,5)  [bloco: ÁRVORE DESENHO 1,5]
 // Considere uma árvore binária de busca inicialmente vazia. Execute os passos
 // abaixo claramente:

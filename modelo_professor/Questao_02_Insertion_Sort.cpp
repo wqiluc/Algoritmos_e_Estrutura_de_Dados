@@ -1,4 +1,3 @@
-// NOTA: 1.0 / 1.0 (as 9 iterações estão certas)
 // QUESTÃO 02 – Insertion Sort (1,0) [bloco: SORTS 2,0]
 // Ordene o vetor: [21, 9, 30, 4, 17, 12, 26, 2, 15, 7] utilizando o
 // algoritmo Insertion Sort, mostrando todas as iterações.

@@ -1,4 +1,3 @@
-// NOTA: 0.5 / 1.0 (nota da tentativa; o código abaixo já está corrigido. O sort ordena certo e tem o if (menor != i); faltaram int trocas = 0, trocas++ dentro do if e return trocas: int sem return de novo)
 // QUESTÃO 08 – Selection Sort contando trocas (1,0)
 // [bloco: CÓDIGO 2ª UNIDADE 3,5]
 // Crie uma função que ordene um vetor de inteiros em ordem CRESCENTE usando o

@@ -1,4 +1,3 @@
-// NOTA: 1.0 / 1.0 (passada 1 refeita na conferência; as 9 passadas estão certas)
 // QUESTÃO 01 – Bubble Sort (1,0) [bloco: SORTS 2,0]
 // Ordene o vetor: [14, 3, 19, 8, 11, 16, 5, 20, 7, 1] utilizando o algoritmo
 // Bubble Sort, mostrando todas as iterações.

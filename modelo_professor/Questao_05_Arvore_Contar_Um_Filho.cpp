@@ -1,4 +1,3 @@
-// NOTA: 0.6 / 1.0 (nota da tentativa; o código abaixo já está corrigido. 3ª versão: caso base, recursão nos 2 lados, soma e return certos; no if um esq == nullptr devia ser !=, aí a folha conta e o "só esquerda" não: passou 1 dos 5 testes)
 // QUESTÃO 05 – Árvores Binárias: nós com exatamente um filho (1,0)
 // [bloco: CÓDIGO 1ª UNIDADE 3,0]
 // Crie uma função RECURSIVA que retorne quantos nós de uma árvore binária

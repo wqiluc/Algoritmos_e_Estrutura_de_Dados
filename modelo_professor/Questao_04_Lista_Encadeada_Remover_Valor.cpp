@@ -1,4 +1,3 @@
-// NOTA: 0.7 / 2.0 (nota da tentativa; o código abaixo já está corrigido. a 0.3: ligação do nó novo dentro do while, a lista nunca passa de 1 nó; b 0.4: int sem return; c em branco)
 // QUESTÃO 04 – Lista encadeada simples (programa completo) (2,0)
 //  bloco: CÓDIGO 1ª UNIDADE 3,0] Implemente uma lista encadeada simples, 
 // onde realize as seguintes operações:

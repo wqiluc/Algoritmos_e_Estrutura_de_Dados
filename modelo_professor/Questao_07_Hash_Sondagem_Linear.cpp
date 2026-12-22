@@ -1,4 +1,3 @@
-// NOTA: 0.0 / 1.5 (em branco na tentativa; a resposta abaixo é a correta)
 // QUESTÃO 07 – Hash com sondagem linear (programa completo) (1,5)
 //                                              [bloco: CÓDIGO 2ª UNIDADE 3,5]
 // Implemente uma tabela hash de tamanho 10, com função hash chave % 10 e

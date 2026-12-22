@@ -1,4 +1,3 @@
-// NOTA: 0.0 / 1.0 (em branco na tentativa; a resposta abaixo é a correta)
 // QUESTÃO 06 – Busca Binária contando comparações (1,0)
 //                                              [bloco: CÓDIGO 2ª UNIDADE 3,5]
 // Crie uma função de busca binária que retorne a posição do valor procurado
@@ -40,34 +39,34 @@ using namespace std;
 // a)
 // O & em comparacoes faz o valor contado aqui dentro voltar para a main.
 
-int buscaBinaria(int vetor[], int tamanho, int valor, int &comparacoes)
+int buscaBinaria(int vetor[], int tam_vetor, int valor, int &comparacoes)
 {
     int inicio = 0;
-    int fim = tamanho - 1;
+    int final = tam_vetor - 1;
     int meio;
 
-    comparacoes = 0; // zera ANTES de começar
+    comparacoes = 0;
 
-    while (inicio <= fim)
+    while (inicio <= final)
     {
-        meio = (inicio + fim) / 2;
-        comparacoes++; // olhou o vetor[meio]: conta 1
+        meio = (inicio + final) / 2;
 
         if (vetor[meio] == valor)
         {
-            return meio; // achou: devolve o MEIO (não o inicio)
+            return meio;
         }
+
         else if (vetor[meio] < valor)
         {
-            inicio = meio + 1; // o valor é maior: segue pela direita
+            meio = inicio + 1;
         }
+
         else
         {
-            fim = meio - 1; // o valor é menor: segue pela esquerda
+            meio = final - 1;
         }
     }
-
-    return -1; // não achou
+    return -1;
 }
 
 // b) (no papel)
