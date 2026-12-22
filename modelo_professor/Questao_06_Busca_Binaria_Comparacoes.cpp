@@ -58,12 +58,12 @@ int buscaBinaria(int vetor[], int tam_vetor, int valor, int &comparacoes)
 
         else if (vetor[meio] < valor)
         {
-            meio = inicio + 1;
+            inicio = meio + 1;
         }
 
         else
         {
-            meio = final - 1;
+            final = meio - 1;
         }
     }
     return -1;
